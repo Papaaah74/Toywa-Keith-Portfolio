@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#03220d">
+  <meta name="description" content="Toywa Keith's frontend development portfolio.">
+  <title>Toywa Keith</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="logo" href="#top" aria-label="Toywa Keith home">TOYWA<span>.</span>KEITH</a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-cta">hello()</a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button"
+          aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap" style="display: contents;">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span> Open to opportunities</div>
+          <h1>Frontend developer building interfaces that feel <em>thoughtful</em>.</h1>
+          <p>
+            I'm Toywa Keith, a frontend developer who turns ideas into clear, responsive web
+            experiences. I care about thoughtful details, accessible interfaces, and code that's
+            easy to maintain.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">Explore my work</a>
+            <a href="documents/Toywa_Keith.pdf" class="btn btn-ghost" download="Toywa_Keith.pdf">Download résumé</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="component-panel" aria-label="Site appearance controls">
+          <div class="panel-head">
+            <span class="pip r"></span><span class="pip y"></span><span class="pip g"></span>
+            <span class="panel-title">site appearance</span>
+          </div>
+
+          <div class="component-row">
+            <span class="component-label" id="theme-label">dark theme</span>
+            <button class="toggle" id="theme-toggle" type="button" role="switch"
+              aria-checked="true" aria-label="Switch to light theme"></button>
+          </div>
+
+          <div class="component-row">
+            <label class="component-label" for="contrast-slider">contrast</label>
+            <input id="contrast-slider" type="range" min="0" max="100" value="70"
+              aria-label="Adjust page contrast" aria-valuetext="70 percent">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="reveal">
+      <div class="wrap">
+        <div class="section-tag">// selected work</div>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-intro">
+          Sample projects exploring frontend development, interface design, and practical ways to
+          make the web easier to use. Update these examples to match your own work.
+        </p>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-thumb"><span class="mono">portfolio_site</span></div>
+            <div class="work-body">
+              <h3>Responsive Portfolio</h3>
+              <p>A portfolio concept for presenting projects, skills, and contact details in a clear, responsive layout.</p>
+              <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb"><span class="mono">component_library</span></div>
+            <div class="work-body">
+              <h3>Interactive Component Library</h3>
+              <p>A set of reusable interface elements exploring consistent styling, clear feedback, and accessible controls.</p>
+              <div class="tag-row"><span class="tag">UI Design</span><span class="tag">CSS</span><span class="tag">Accessibility</span></div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb"><span class="mono">project_dashboard</span></div>
+            <div class="work-body">
+              <h3>Project Dashboard Concept</h3>
+              <p>A dashboard concept that organizes key information into scannable sections with responsive cards.</p>
+              <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Responsive Design</span></div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb"><span class="mono">accessible_landing</span></div>
+            <div class="work-body">
+              <h3>Accessible Landing Page</h3>
+              <p>A landing page concept focused on readable content, keyboard-friendly controls, and mobile layouts.</p>
+              <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Accessibility</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="stack-section reveal">
+      <div class="wrap">
+        <div class="section-tag">// toolkit</div>
+        <h2 class="section-title">Tools I’m learning and using</h2>
+        <p class="section-intro">A growing toolkit for building responsive interfaces and improving my frontend practice.</p>
+
+        <div class="stack-grid">
+          <div class="stack-item"><h3>HTML</h3><span class="lvl">web foundations</span></div>
+          <div class="stack-item"><h3>CSS</h3><span class="lvl">layout and styling</span></div>
+          <div class="stack-item"><h3>JavaScript</h3><span class="lvl">interactivity</span></div>
+          <div class="stack-item"><h3>GitHub</h3><span class="lvl">version control</span></div>
+          <div class="stack-item"><h3>Responsive Design</h3><span class="lvl">all screen sizes</span></div>
+          <div class="stack-item"><h3>Accessibility</h3><span class="lvl">inclusive interfaces</span></div>
+          <div class="stack-item"><h3>Figma</h3><span class="lvl">design exploration</span></div>
+          <div class="stack-item"><h3>React</h3><span class="lvl">learning</span></div>
+        </div>
+      </div>
+    </section>
+
+   <!-- ======================================
+     ABOUT SECTION
+====================================== -->
+
+<section id="about" class="reveal">
+
+    <div class="wrap">
+
+        <div class="about-grid">
+
+            <!-- PROFILE IMAGE -->
+            <div class="about-photo">
+
+                <img
+                    src="images/Keith Toywa.jpeg"
+                >
+
+            </div>
+
+
+            <!-- ABOUT CONTENT -->
+            <div class="about-text">
+
+                <div class="section-tag">
+                    // about
+                </div>
+
+                <h2 class="section-title">
+                    Hi, I'm Toywa.
+                </h2>
+
+                <p>
+                    I'm a frontend developer interested in building
+                    useful, easy-to-use digital experiences. I enjoy
+                    turning designs into working interfaces and
+                    refining the details that help a site feel clear
+                    and responsive.
+                </p>
+
+                <p>
+                    <strong>What I value:</strong>
+                    accessible design, thoughtful interactions,
+                    clean code, collaboration, and continuous learning.
+                </p>
+
+
+                <!-- CAREER TIMELINE -->
+                <div class="timeline">
+
+                    <div class="timeline-row">
+
+                        <span class="mono">Now</span>
+
+                        <div>
+                            <h3>Building and learning</h3>
+
+                            <span>
+                                Developing projects to strengthen my
+                                frontend skills and portfolio.
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="timeline-row">
+
+                        <span class="mono">Focus</span>
+
+                        <div>
+                            <h3>Frontend development</h3>
+
+                            <span>
+                                Practicing semantic HTML, responsive CSS,
+                                and JavaScript interactions.
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="timeline-row">
+
+                        <span class="mono">Next</span>
+
+                        <div>
+                            <h3>Growing through projects</h3>
+
+                            <span>
+                                Looking for opportunities to contribute,
+                                collaborate, and improve.
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- END ABOUT SECTION -->
+
+          <div class="about-text">
+            <div class="section-tag">// about</div>
+            <h2 class="section-title">Hi, I'm Toywa.</h2>
+            <p>
+              I'm a frontend developer interested in building useful, easy-to-use digital
+              experiences. I enjoy turning designs into working interfaces and refining the details
+              that help a site feel clear and responsive.
+            </p>
+            <p>
+              <strong>What I value:</strong> accessible design, thoughtful interactions, clean code,
+              collaboration, and continuous learning.
+            </p>
+
+            <div class="timeline">
+              <div class="timeline-row">
+                <span class="mono">Now</span>
+                <div><h3>Building and learning</h3><span>Developing projects to strengthen my frontend skills and portfolio.</span></div>
+              </div>
+              <div class="timeline-row">
+                <span class="mono">Focus</span>
+                <div><h3>Frontend development</h3><span>Practicing semantic HTML, responsive CSS, and JavaScript interactions.</span></div>
+              </div>
+              <div class="timeline-row">
+                <span class="mono">Next</span>
+                <div><h3>Growing through projects</h3><span>Looking for opportunities to contribute, collaborate, and improve.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact reveal">
+      <div class="wrap">
+        <div class="section-tag">// get in touch</div>
+        <h2>Let’s build something useful.</h2>
+        <p>Have a project, opportunity, or idea to discuss? Reach out by email or connect with me online.</p>
+
+        <div class="contact-actions">
+          <a href="mailto:ktoywa74@gmail.com" class="btn btn-primary">Email app</a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;to=ktoywa74%40gmail.com"
+            class="btn btn-ghost" target="_blank" rel="noopener noreferrer">Gmail</a>
+          <a href="documents/Toywa_Keith.pdf" class="btn btn-ghost" download="Toywa_Keith.pdf">Download résumé</a>
+          <a href="https://github.com/papaaah74" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/search/results/people/?keywords=Keith%20Toywa"
+            class="btn btn-ghost" target="_blank" rel="noopener noreferrer">LinkedIn: Keith Toywa</a>
+          <a href="https://x.com/KeithToywa" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">X: @KeithToywa</a>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <label>
+            Your name
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+
+          <label>
+            Your email
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" required></textarea>
+          </label>
+
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
+
+          <button class="btn btn-primary" type="submit" id="contact-submit">Send message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© 2026 Toywa Keith</span>
+      <div class="socials" aria-label="Social accounts">
+        <a href="mailto:ktoywa74@gmail.com">Email app</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;to=ktoywa74%40gmail.com"
+          target="_blank" rel="noopener noreferrer">Gmail</a>
+        <a href="https://github.com/papaaah74" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/search/results/people/?keywords=Keith%20Toywa"
+          target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://x.com/KeithToywa" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="documents/Toywa_Keith.pdf" download="Toywa_Keith.pdf">Download résumé</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
